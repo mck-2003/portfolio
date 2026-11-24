@@ -10,9 +10,38 @@
     grid-template-rows: 20% 20% 20% 20% 20%;
 }
 
+iframe {
+  width: 100%;
+  height:600px;
+}
+
+.modal {
+  background-color:rgba(0,0,0,0.9);;
+}
+
 
 #entryModal.hidden {
   display: none;
+}
+
+.modalContent {
+  display:grid;
+  background-color: white;
+  width: 80%;
+  margin:auto;
+  margin-top:2%;
+  height: fit-content;
+  padding: 16px;
+  gap: 16px;
+}
+
+.modal.hidden {
+  display: none;
+}
+
+.closeButton {
+  justify-content: right;
+  display:flex;
 }
 
 .modalBackground {
@@ -179,7 +208,7 @@ display: grid;
 .textColumn {
 display: flex;
 flex-direction: column;
-gap: 24px;
+gap: 16px;
 }
 
 a {
@@ -217,4 +246,13 @@ button.alternate:hover {
 .imageColumn {
     display:flex;
     justify-content: top;
+}
+
+.buttonRow {
+  display: flex;
+  gap: 16px;
+}
+
+.buttonRow.alternate {
+  justify-content: right;
 }
